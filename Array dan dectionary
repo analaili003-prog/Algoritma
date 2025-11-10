@@ -1,0 +1,57 @@
+# ARRAY 
+
+mahasiswa_list = ["Tia", "Yemima", "Indri", "Maya", "Leha"]
+
+print("Daftar Nama Mahasiswa:", mahasiswa_list)
+
+# Mengakses 
+print("Mahasiswa pertama:", mahasiswa_list[0])
+
+# Menambah 
+mahasiswa_list.append("Dewi")
+print("Setelah menambah Dewi:", mahasiswa_list)
+
+# Menghapus 
+mahasiswa_list.remove("Yemima")
+print("Setelah menghapus Yemima:", mahasiswa_list)
+
+# DICTIONARY 
+
+mahasiswa = {
+    "nama": "Analaili Fahrunnisa",
+    "nim": "D0425505",
+    "jurusan": "Sistem Informasi",
+    "kelas": "Sisfo A",
+    "angkatan": 2025,
+    "alamat": "Palu, Sulawesi Tengah",
+
+    "nilai": {
+        "algoritma_pemrograman": 90,
+        "struktur_data": 87,
+        "basis_data": 96,
+        "pemrograman_python": 98
+    },
+
+    "mata_kuliah_diambil": [
+        "Algoritma Pemrograman",
+        "Basis Data",
+        "Pemrograman Python",
+        "Kalkulus Informatika"
+    ]
+}
+
+# Menampilkan data
+print("\nData Mahasiswa:", mahasiswa)
+
+# Mengakses data
+print("Nama:", mahasiswa["nama"])
+print("Kelas:", mahasiswa["kelas"])
+print("Nilai Python:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Update nilai
+mahasiswa["nilai"]["pemrograman_python"] = 98
+print("Nilai Python Setelah Update:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Menambah data baru
+mahasiswa["status"] = "Aktif"
+print("Setelah menambah status:", mahasiswa)
