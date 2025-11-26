@@ -1,0 +1,23 @@
+# Algoritma
+# Contoh List
+list_buah = ["manggis", "rambutan", "durian"]
+print("List awal:", list_buah)
+
+# Mengubah elemen list
+list_buah[1] = "langsat"
+print("List setelah diubah:", list_buah)
+
+# Menambah elemen list
+list_buah.append("anggur")
+print("List setelah ditambah:", list_buah)
+
+
+# Contoh Tuple
+tuple_hewan = ("harimau", "kambing", "sapi")
+print("\nTuple:", tuple_hewan)
+
+# Percobaan mengubah tuple (akan error jika dijalankan)
+try:
+    tuple_hewan[1] = "kutu"
+except TypeError:
+    print("ERROR: Tuple tidak bisa diubah!")
